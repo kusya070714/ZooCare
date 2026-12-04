@@ -50,12 +50,7 @@
 
       <section class="products section" id="catalog">
         <div class="section-heading"><div><p class="eyebrow">популярне цього тижня</p><h2>Обирають хвостики</h2></div><a href="#catalog">Дивитись усе <span>→</span></a></div>
-        <div class="product-grid">
-          <article class="product-card"><div class="product-image warm"><span class="badge">хіт</span><img src="https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=700&q=80" alt="Сухий корм для собак" /></div><p class="brand">BRIT CARE</p><h3>Сухий корм для дорослих собак</h3><div class="price-row"><strong>649 ₴</strong><button class="add" data-product="Сухий корм для дорослих собак" aria-label="Додати корм у кошик">+</button></div></article>
-          <article class="product-card"><div class="product-image mint"><img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&fit=crop&w=700&q=80" alt="Іграшка для собаки" /></div><p class="brand">KONG</p><h3>М'яка іграшка «Лисичка»</h3><div class="price-row"><strong>289 ₴</strong><button class="add" data-product="М'яка іграшка Лисичка" aria-label="Додати іграшку у кошик">+</button></div></article>
-          <article class="product-card"><div class="product-image peach"><span class="badge sale">−15%</span><img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=700&q=80" alt="Кіт" /></div><p class="brand">ROYAL CANIN</p><h3>Вологий корм для вибагливих котів</h3><div class="price-row"><strong>42 ₴ <del>49 ₴</del></strong><button class="add" data-product="Вологий корм для котів" aria-label="Додати корм у кошик">+</button></div></article>
-          <article class="product-card"><div class="product-image blue"><img src="https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=700&q=80" alt="Папуга" /></div><p class="brand">NATURE LAND</p><h3>Суміш для хвилястих папуг</h3><div class="price-row"><strong>119 ₴</strong><button class="add" data-product="Суміш для папуг" aria-label="Додати суміш у кошик">+</button></div></article>
-        </div>
+        <div class="product-grid" id="product-grid"><p class="catalog-status">Завантажуємо товари…</p></div>
       </section>
 
       <section class="benefits section" id="delivery">
@@ -68,6 +63,8 @@
     </main>
     <footer><a class="logo" href="#home"><span>✦</span>ZooCare</a><p>© 2026 ZooCare. Створено з любов’ю до тваринок.</p><div><a href="#home">Instagram</a><a href="#home">Facebook</a></div></footer>
     <div class="toast" role="status" aria-live="polite">Товар додано до кошика 🐾</div>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-config.js"></script>
     <script src="script.js"></script>
   </body>
 </html>
